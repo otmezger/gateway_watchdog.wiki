@@ -3,7 +3,7 @@ Welcome to the gateway_watchdog wiki!
 
 
 - boot
-- change password de root a: root_Gateway_IoT#
+- change password de root a:
 - sudo apt-get update
 - sudo apt-get upgrade
 - sudo apt-get install vim
